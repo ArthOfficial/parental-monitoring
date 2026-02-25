@@ -1,0 +1,17 @@
+Steps:
+first open terminal and run
+cd client 
+then run
+npx ngrok http 3000
+npm start
+
+
+
+2️⃣ Connect the Phone to the Laptop
+Click the ⚙️ Config button.
+Delete http://localhost:3000.
+Type your laptop's Local IP or your Ngrok URL.
+Local IP Example: local device ip:3000 (Make sure phone and laptop are on same WiFi!)
+Ngrok Example: https://xxxx-xxxx.ngrok-free.app (Works even on Mobile Data!)
+Click Save.
+

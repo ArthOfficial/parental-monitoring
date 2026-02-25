@@ -1,0 +1,17 @@
+{
+    "name": "parental-app-server",
+    "version": "1.0.0",
+    "description": "Backend for Parental Screen Share App",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "auto-launch": "^5.0.5",
+        "cors": "^2.8.6",
+        "express": "^4.18.2",
+        "screenshot-desktop": "^1.15.3",
+        "sharp": "^0.32.6",
+        "socket.io": "^4.7.2"
+    }
+}

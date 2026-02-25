@@ -1,0 +1,21 @@
+{
+  "appId": "com.parental.monitor",
+  "appName": "Parental Monitor",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true,
+    "allowNavigation": [
+      "*"
+    ]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "backgroundColor": "#0f0f0f",
+      "showSpinner": true,
+      "androidSpinnerStyle": "large",
+      "spinnerColor": "#6366f1"
+    }
+  }
+}
